@@ -1,0 +1,31 @@
+# Datasets (audio + cached features live outside the repo)
+data/
+
+# Trained weights, checkpoints, run artifacts
+experiments/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Conda/venv
+.conda/
+*.env
+
+# Wandb
+wandb/
