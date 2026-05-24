@@ -1,0 +1,12 @@
+{
+  "experiment_name": "dlvm_e5_realmosaic_s43",
+  "class_balanced": false,
+  "loss_fn": "bce",
+  "use_vae": true,
+  "use_real_mosaic": true,
+  "n_perch_actors": 3,
+  "perch_gpu_fraction": 1.0,
+  "epochs": 50,
+  "phase": 2,
+  "seed": 43
+}

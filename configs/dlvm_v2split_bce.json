@@ -1,0 +1,12 @@
+{
+  "experiment_name": "dlvm_v2split_bce",
+  "class_balanced": false,
+  "use_vae": true,
+  "epochs": 30,
+  "phase": 2,
+  "loss_fn": "bce",
+  "eval_split": "experiments/perch_eval/eval_split_v2.json",
+  "mosaic_eval_dir": "experiments/perch_eval/mosaic_eval_v2",
+  "use_eval_split": true,
+  "seed": 42
+}

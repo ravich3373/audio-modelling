@@ -1,0 +1,9 @@
+{
+  "experiment_name": "dlvm_perchin",
+  "class_balanced": false,
+  "use_vae": true,
+  "epochs": 30,
+  "phase": 3,
+  "use_perch_input": true,
+  "loss_fn": "bce"
+}

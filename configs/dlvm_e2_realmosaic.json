@@ -1,0 +1,17 @@
+{
+  "experiment_name": "dlvm_e2_realmosaic",
+  "class_balanced": false,
+  "use_vae": true,
+  "use_perch_distill": true,
+  "perch_distill_weight": 0.1,
+  "perch_distill_pool": "mean",
+  "use_real_mosaic": true,
+  "n_perch_actors": 3,
+  "epochs": 50,
+  "phase": 2,
+  "loss_fn": "bce",
+  "use_audio_aug": false,
+  "eval_split": "experiments/perch_eval/eval_split_v2.json",
+  "mosaic_eval_dir": "experiments/perch_eval/mosaic_eval_v2",
+  "seed": 42
+}

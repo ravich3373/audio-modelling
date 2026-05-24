@@ -1,0 +1,9 @@
+{
+  "experiment_name": "dlvm_ctrl_recon0_50",
+  "class_balanced": false,
+  "loss_fn": "bce",
+  "use_vae": true,
+  "recon_weight": 0.0,
+  "epochs": 50,
+  "phase": 2
+}

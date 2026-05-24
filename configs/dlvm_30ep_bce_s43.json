@@ -1,0 +1,9 @@
+{
+  "experiment_name": "dlvm_30ep_bce_s43",
+  "class_balanced": false,
+  "use_vae": true,
+  "epochs": 30,
+  "phase": 2,
+  "loss_fn": "bce",
+  "seed": 43
+}

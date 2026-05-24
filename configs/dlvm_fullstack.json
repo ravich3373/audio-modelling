@@ -1,0 +1,13 @@
+{
+  "experiment_name": "dlvm_fullstack",
+  "class_balanced": false,
+  "loss_fn": "bce",
+  "use_vae": true,
+  "use_perch_distill": true,
+  "perch_distill_weight": 0.1,
+  "head_type": "prototype",
+  "num_prototypes": 4,
+  "ortho_weight": 0.001,
+  "epochs": 30,
+  "phase": 3
+}

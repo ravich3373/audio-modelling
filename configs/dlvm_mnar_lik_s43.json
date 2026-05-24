@@ -1,0 +1,9 @@
+{
+  "experiment_name": "dlvm_mnar_lik_s43",
+  "class_balanced": false,
+  "use_vae": true,
+  "epochs": 30,
+  "phase": 3,
+  "loss_fn": "mnar_lik",
+  "seed": 43
+}
