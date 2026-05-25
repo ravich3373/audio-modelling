@@ -1,0 +1,8 @@
+{
+  "experiment_name": "dlvm_p2_vae_r03",
+  "class_balanced": true,
+  "loss_fn": "bce",
+  "use_vae": true,
+  "recon_weight": 0.3,
+  "phase": 2
+}

@@ -1,0 +1,9 @@
+{
+  "experiment_name": "dlvm_p2_ssl",
+  "class_balanced": false,
+  "loss_fn": "bce",
+  "use_vae": true,
+  "phase": 2,
+  "use_unlabeled": true,
+  "unlabeled_weight": 1.0
+}

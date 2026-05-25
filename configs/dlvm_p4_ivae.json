@@ -1,0 +1,8 @@
+{
+  "experiment_name": "dlvm_p4_ivae",
+  "class_balanced": false,
+  "loss_fn": "bce",
+  "use_vae": true,
+  "use_ivae": true,
+  "phase": 4
+}

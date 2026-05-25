@@ -1,0 +1,8 @@
+{
+  "experiment_name": "dlvm_p1_asl_soft",
+  "class_balanced": true,
+  "loss_fn": "asl",
+  "asl_gamma_neg": 2.0,
+  "asl_clip": 0.0,
+  "phase": 1
+}

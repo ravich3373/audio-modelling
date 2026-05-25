@@ -1,0 +1,23 @@
+{
+  "experiment_name": "dlvm_phase3_filemil_mt",
+  "use_vae": true,
+  "use_perch_distill": false,
+  "epochs": 30,
+  "phase": 3,
+  "loss_fn": "bce",
+  "lr": 1e-05,
+  "batch_size": 128,
+  "eval_split": "experiments/perch_eval/eval_split_v2.json",
+  "mosaic_eval_dir": "experiments/perch_eval/mosaic_eval_v2",
+  "train_sources": [
+    "train_audio",
+    "ss_train"
+  ],
+  "teacher_ckpt": "experiments_hdd/file_mil_v1_hybrid_linsmax/best_model.pt",
+  "p3_ema_decay": 0.999,
+  "p3_unlabelled_weight": 0.5,
+  "p3_confidence_tau": 0.6,
+  "p3_unlabelled_batch_size": 256,
+  "p3_sharpen_teacher_temp": 0.5,
+  "seed": 42
+}

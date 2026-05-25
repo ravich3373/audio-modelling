@@ -1,0 +1,10 @@
+{
+  "experiment_name": "dlvm_p3_mnar_t03_s43",
+  "class_balanced": false,
+  "loss_fn": "bce",
+  "use_vae": true,
+  "use_mechanism": true,
+  "phase": 3,
+  "mnar_tau": 0.3,
+  "seed": 43
+}
