@@ -1,0 +1,20 @@
+{
+  "experiment_name": "protossm_v1",
+  "cache_dir": "experiments/perch_eval/protossm_cache",
+  "n_windows": 12,
+  "n_classes": 234,
+  "d_model": 128,
+  "d_state": 16,
+  "use_cross_attn": true,
+  "cross_attn_heads": 2,
+  "dropout": 0.15,
+  "lr": 0.001,
+  "n_epochs": 40,
+  "patience": 8,
+  "batch_files": 64,
+  "swa_frac": 0.65,
+  "swa_lr": 0.0004,
+  "mse_weight": 0.0,
+  "seed": 42,
+  "output_dir": "experiments_hdd"
+}

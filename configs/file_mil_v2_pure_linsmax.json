@@ -1,0 +1,18 @@
+{
+  "experiment_name": "file_mil_v2_pure_linsmax",
+  "class_balanced": false,
+  "use_vae": true,
+  "epochs": 30,
+  "phase": 2,
+  "loss_fn": "bce",
+  "eval_split": "experiments/perch_eval/eval_split_v2.json",
+  "mosaic_eval_dir": "experiments/perch_eval/mosaic_eval_v2",
+  "mil_agg": "linear_softmax",
+  "mil_lambda_window": 0.0,
+  "mil_label_smoothing": 0.0,
+  "mil_file_batch_size": 8,
+  "init_from_teacher": true,
+  "teacher_ckpt": "experiments_hdd/dlvm_audioaug_p2_aug/best_model.pt",
+  "lr": 0.0001,
+  "seed": 42
+}
